@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "crystalf",
+  "version": "${version}",
+  "name": "Crystal F Offhand",
+  "description": "Im Inventar: F schiebt das Item unter dem Mauszeiger in die Offhand.",
+  "authors": ["du"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["crystalf.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
