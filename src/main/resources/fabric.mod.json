@@ -3,10 +3,14 @@
   "id": "crystalf",
   "version": "${version}",
   "name": "Crystal F Offhand",
-  "description": "Im Inventar: F schiebt das Item unter dem Mauszeiger in die Offhand.",
+  "description": "Im Inventar: F schiebt das Item unter dem Mauszeiger in die Offhand. Per Mod Menu an- und ausschaltbar.",
   "authors": ["du"],
   "license": "MIT",
+  "icon": "assets/crystalf/icon.png",
   "environment": "client",
+  "entrypoints": {
+    "modmenu": ["de.crystalf.CrystalFModMenu"]
+  },
   "mixins": ["crystalf.mixins.json"],
   "depends": {
     "fabricloader": ">=0.20.1",

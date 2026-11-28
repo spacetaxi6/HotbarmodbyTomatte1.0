@@ -1,5 +1,6 @@
 package de.crystalf.mixin;
 
+import de.crystalf.CrystalFConfig;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.input.KeyEvent;
@@ -25,6 +26,11 @@ public abstract class AbstractContainerScreenMixin {
 
     @Inject(method = "keyPressed", at = @At("HEAD"), cancellable = true)
     private void crystalf$offhandOnF(KeyEvent event, CallbackInfoReturnable<Boolean> cir) {
+        // Per Mod Menu ausgeschaltet?
+        if (!CrystalFConfig.isEnabled()) {
+            return;
+        }
+
         if (event.key() != OFFHAND_KEY) {
             return;
         }
